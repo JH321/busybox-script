@@ -1,0 +1,13 @@
+bin/
+dev/
+etc/*
+mnt/
+proc/
+sbin/
+sys/
+usr/
+
+!.gitignore
+!init
+!etc/init.d
+!etc/init.d/rcS

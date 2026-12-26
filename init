@@ -1,0 +1,30 @@
+#!/bin/sh
+
+# Suppress kernel messages
+dmesg -n 1
+clear
+
+# Mount virtual file systems
+mount -t devtmpfs none /dev
+
+ls /dev
+ls /mnt/ 
+
+mount -t ext4 -o rw /dev/sda /mnt/root
+
+# Clear root
+rm -rf /mnt/root/*
+
+# Copy all files in rootfs to root
+cp -a / /mnt/root
+
+# Clean up 
+umount /dev
+
+#exec cttyhack sh
+exec switch_root /mnt/root /sbin/init
+
+
+
+
+
