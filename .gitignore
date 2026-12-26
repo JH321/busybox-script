@@ -7,7 +7,5 @@ sbin/
 sys/
 usr/
 
-!.gitignore
-!init
 !etc/init.d
 !etc/init.d/rcS
