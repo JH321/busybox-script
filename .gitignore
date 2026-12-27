@@ -1,6 +1,5 @@
 bin/
 dev/
-etc/*
 mnt/
 proc/
 sbin/
@@ -8,6 +7,3 @@ sys/
 usr/
 
 *.cpio.gz
-
-!etc/init.d
-!etc/init.d/rcS
