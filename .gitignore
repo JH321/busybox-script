@@ -7,5 +7,7 @@ sbin/
 sys/
 usr/
 
+*.cpio.gz
+
 !etc/init.d
 !etc/init.d/rcS
