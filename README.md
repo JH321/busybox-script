@@ -2,7 +2,7 @@ Some scripts for initramfs using busybox for quickly starting the linux kernel i
 
 Derived from resources:
 - www.youtube.com/watch?v=eGHQU0EUQWQ
-- embeddedpathashala.com/busybox-init-and-inittab-explained/
+- https://embeddedpathashala.com/busybox-init-and-inittab-explained/
 
 Beforehand, ensure that the linux kernel and busybox repos are cloned in an accessible directory. Ensure WGET and related configs are disabled before building busybox. After doing "make" and "make CONFIG_PREFIX=$PWD/BUSYBOX" in the cloned busybox repo, copy the contents of resulting "BUSYBOX" directory (after removing linuxrc inside it) in the busybox repo into this repository's directory. Then in this repository's directory, make the directories "mnt/root", "dev", "proc", and "sys".
 
